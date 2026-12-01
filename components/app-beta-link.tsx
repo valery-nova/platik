@@ -14,8 +14,8 @@ export function AppBetaLink({
 }) {
   return (
     <a
-      href="/downloads/platik-beta.apk"
-      download="platik-beta.apk"
+      href="/downloads/Platik-1.0.1-android-arm64.apk"
+      download="Platik-1.0.1-android-arm64.apk"
       className={className}
       title={title}
       onClick={() => track("app_beta_click", { source: "landing" })}
